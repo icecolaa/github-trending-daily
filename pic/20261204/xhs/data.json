@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-04",
+  "window": "GitHub Trending · daily · 2026-12-04 20:31 UTC+8",
+  "headline": "榜首新增 743 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "mattpocock 技能库以743星登顶，OpenWorker与Cursor插件库紧随其后；今日榜单仅10条且前十较昨日全部换血，合计新增2244星，AI开发工具占明显多数。",
+  "trends": [
+    "榜首 +743 星",
+    "Top10 全部换血",
+    "合计 +2244 星"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "lang": "Shell",
+      "new_stars": 743,
+      "total_stars": 338963,
+      "one_liner": "面向真实工程工作的可组合 Agent 技能",
+      "display": "skills"
+    },
+    {
+      "rank": 2,
+      "repo": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "name": "openworker",
+      "lang": "Python",
+      "new_stars": 291,
+      "total_stars": 20189,
+      "one_liner": "本地优先的 AI 桌面协作者与 Agent SDK",
+      "display": "openworker"
+    },
+    {
+      "rank": 3,
+      "repo": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "lang": "TypeScript",
+      "new_stars": 279,
+      "total_stars": 21521,
+      "one_liner": "Cursor 官方插件规范与插件市场",
+      "display": "plugins"
+    },
+    {
+      "rank": 4,
+      "repo": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "lang": "TypeScript",
+      "new_stars": 222,
+      "total_stars": 16739,
+      "one_liner": "流式生成结构化 UI 的开源框架",
+      "display": "openui"
+    },
+    {
+      "rank": 5,
+      "repo": "TauricResearch/TradingAgents",
+      "owner": "TauricResearch",
+      "name": "TradingAgents",
+      "lang": "TypeScript",
+      "new_stars": 212,
+      "total_stars": 124746,
+      "one_liner": "多 Agent 金融研究与风险分析工具",
+      "display": "TradingAgents"
+    },
+    {
+      "rank": 6,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "new_stars": 156,
+      "total_stars": 60450,
+      "one_liner": "让编码 Agent 调用 Chrome DevTools",
+      "display": "chrome-devtools-mcp"
+    },
+    {
+      "rank": 7,
+      "repo": "ravindu644/Droidspaces-OSS",
+      "owner": "ravindu644",
+      "name": "Droidspaces-OSS",
+      "lang": "Kotlin",
+      "new_stars": 134,
+      "total_stars": 2888,
+      "one_liner": "在 Android 与 Linux 上原生运行发行版容器",
+      "display": "Droidspaces-OSS"
+    },
+    {
+      "rank": 8,
+      "repo": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "lang": "TypeScript",
+      "new_stars": 102,
+      "total_stars": 31100,
+      "one_liner": "密钥、证书与 AI Agent 访问安全平台",
+      "display": "infisical"
+    },
+    {
+      "rank": 9,
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "owner": "Universidade-Livre",
+      "name": "ciencia-da-computacao",
+      "lang": "未标注",
+      "new_stars": 58,
+      "total_stars": 21206,
+      "one_liner": "免费自学计算机科学完整课程路线",
+      "display": "ciencia-da-computacao"
+    },
+    {
+      "rank": 10,
+      "repo": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "lang": "C++",
+      "new_stars": 47,
+      "total_stars": 90872,
+      "one_liner": "比特币全节点实现与集成主干",
+      "display": "bitcoin"
+    }
+  ],
+  "note_title": "GitHub 飙升榜｜榜首 +743 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AIAgent",
+    "#程序员",
+    "#技术分享"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按本次页面的 stars today 降序取前 10 条；页面实际仅返回 10 条，故按实际条数全部纳入；全部条目的新增星与总星均可核实，无缺失条目；同分按页面顺序（本期无同分）。"
+}

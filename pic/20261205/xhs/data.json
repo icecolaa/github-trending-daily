@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-05",
+  "window": "GitHub Trending · daily · 2026-12-05 22:28 UTC+8",
+  "headline": "榜首新增 1117 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "mattpocock技能库以1117星卫冕，OpenUI跃居第2；本期页面14条中6席为昨日留榜，本地大模型推理工具密集出现，Top10合计新增5567星，覆盖5种语言。",
+  "trends": [
+    "榜首 +1117 星卫冕",
+    "6 席昨日在榜",
+    "合计 +5567 星"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "lang": "Shell",
+      "new_stars": 1117,
+      "total_stars": 340095,
+      "one_liner": "面向真实工程工作的可组合 Agent 技能",
+      "display": "skills"
+    },
+    {
+      "rank": 2,
+      "repo": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "lang": "TypeScript",
+      "new_stars": 969,
+      "total_stars": 17798,
+      "one_liner": "流式生成结构化 UI 的开源框架",
+      "display": "openui"
+    },
+    {
+      "rank": 3,
+      "repo": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "name": "Strata",
+      "lang": "C++",
+      "new_stars": 787,
+      "total_stars": 51577,
+      "one_liner": "在消费级硬件本地运行大模型的推理引擎",
+      "display": "Strata"
+    },
+    {
+      "rank": 4,
+      "repo": "VoltAgent/awesome-design-md",
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "lang": "未标注",
+      "new_stars": 687,
+      "total_stars": 134181,
+      "one_liner": "让 AI 生成一致风格 UI 的设计文档集",
+      "display": "awesome-design-md"
+    },
+    {
+      "rank": 5,
+      "repo": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "lang": "TypeScript",
+      "new_stars": 513,
+      "total_stars": 31687,
+      "one_liner": "密钥、证书与 AI Agent 访问安全平台",
+      "display": "infisical"
+    },
+    {
+      "rank": 6,
+      "repo": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "lang": "Python",
+      "new_stars": 388,
+      "total_stars": 76949,
+      "one_liner": "免费路由多种编码 Agent 到各家大模型",
+      "display": "free-claude-code"
+    },
+    {
+      "rank": 7,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "new_stars": 346,
+      "total_stars": 60823,
+      "one_liner": "让编码 Agent 调用 Chrome DevTools",
+      "display": "chrome-devtools-mcp"
+    },
+    {
+      "rank": 8,
+      "repo": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "lang": "C++",
+      "new_stars": 309,
+      "total_stars": 91197,
+      "one_liner": "比特币全节点实现与集成主干",
+      "display": "bitcoin"
+    },
+    {
+      "rank": 9,
+      "repo": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "lang": "TypeScript",
+      "new_stars": 276,
+      "total_stars": 21793,
+      "one_liner": "Cursor 官方插件规范与插件市场",
+      "display": "plugins"
+    },
+    {
+      "rank": 10,
+      "repo": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "lang": "Python",
+      "new_stars": 175,
+      "total_stars": 81002,
+      "one_liner": "本地运行与微调大模型的桌面应用",
+      "display": "unsloth"
+    }
+  ],
+  "note_title": "GitHub 飙升榜｜榜首 +1117 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AIAgent",
+    "#程序员",
+    "#技术分享"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按本次页面 stars today 降序取前 10 条；页面实际返回 14 条，前 10 条新增星与总星均可核实、无缺失条目，故取满 10 条；未入榜 4 条为 llama.cpp +169、wacrm +156、omlx +75、figma 指南 +36；同分按页面顺序（本期无同分）。"
+}

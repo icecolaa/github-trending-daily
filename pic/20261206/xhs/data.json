@@ -1,0 +1,129 @@
+{
+  "date": "2026-12-06",
+  "window": "GitHub Trending · daily · 抓取于 2026-12-06 13:40 (GMT+8)",
+  "headline": "前三名，都在给 Agent 写说明书",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日 3 分钟，刷完今天涨最猛的开源项目",
+  "overview": "榜单一个月内彻底换血。前三名全是喂给 Agent 的上下文资产：设计体系、工程技能、生成式 UI 标准，合计 +3,689 星。另一半看点是本地推理，Strata 两个多月冲到 5.2 万星。",
+  "trends": [
+    "前三名都是给 Agent 的上下文资产",
+    "本地推理三席：Strata / unsloth / llama.cpp",
+    "十六年的 bitcoin 仍在日榜涨 307 星"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "VoltAgent/awesome-design-md",
+      "owner": "VoltAgent",
+      "name": "awesome-design-md",
+      "lang": "暂无数据",
+      "new_stars": 1600,
+      "total_stars": 135029,
+      "one_liner": "134 份品牌设计体系，Agent 照着出同款 UI"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "lang": "Shell",
+      "new_stars": 1125,
+      "total_stars": 340626,
+      "one_liner": "Matt Pocock 的工程技能库，照抄就能用"
+    },
+    {
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "lang": "TypeScript",
+      "new_stars": 964,
+      "total_stars": 18400,
+      "one_liner": "生成式 UI 开放标准，让模型直接吐界面"
+    },
+    {
+      "rank": 4,
+      "repo": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "name": "Strata",
+      "lang": "C++",
+      "new_stars": 804,
+      "total_stars": 52194,
+      "one_liner": "消费级硬件一键跑大模型的推理引擎"
+    },
+    {
+      "rank": 5,
+      "repo": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "lang": "TypeScript",
+      "new_stars": 499,
+      "total_stars": 32076,
+      "one_liner": "开源密钥与证书管理，也管 Agent 凭证"
+    },
+    {
+      "rank": 6,
+      "repo": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "name": "free-claude-code",
+      "lang": "Python",
+      "new_stars": 397,
+      "total_stars": 77427,
+      "one_liner": "用免费额度跑十余种编码 Agent"
+    },
+    {
+      "rank": 7,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "new_stars": 345,
+      "total_stars": 61055,
+      "one_liner": "给编码 Agent 装上 Chrome 调试工具"
+    },
+    {
+      "rank": 8,
+      "repo": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "lang": "C++",
+      "new_stars": 307,
+      "total_stars": 91345,
+      "one_liner": "比特币核心客户端，十六年老项目"
+    },
+    {
+      "rank": 9,
+      "repo": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "lang": "TypeScript",
+      "new_stars": 274,
+      "total_stars": 21950,
+      "one_liner": "Cursor 插件规范与官方插件"
+    },
+    {
+      "rank": 10,
+      "repo": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "lang": "Python",
+      "new_stars": 181,
+      "total_stars": 81297,
+      "one_liner": "本地跑与微调大模型的一站式 UI"
+    }
+  ],
+  "note_title": "前三名都在给Agent写说明书",
+  "hashtags": [
+    "#程序员",
+    "#Github热门",
+    "#开源项目",
+    "#AI编程",
+    "#技术分享",
+    "#效率工具"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "数据口径：GitHub Trending 日榜 stars today（滚动 24 小时），按当日新增 star 降序；页面本次仅返回 14 条，未覆盖第 15–25 名。总 star 与许可证取自 GitHub REST API，为抓取时数值。"
+}

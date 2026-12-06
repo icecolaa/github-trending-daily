@@ -1,37 +1,37 @@
 {
   "date": "2026-12-06",
-  "window": "GitHub Trending · daily · 抓取于 2026-12-06 13:40 (GMT+8)",
-  "headline": "同一批项目，头名换人了",
+  "window": "GitHub Trending · daily · 2026-12-06 20:32 UTC+8",
+  "headline": "榜首新增 2810 星",
   "subhead": "GitHub 飙升榜 Top 10",
-  "kicker": "每日 3 分钟，刷完今天涨最猛的开源项目",
-  "overview": "Top10 和昨天完全重合，只是换了位次：awesome-design-md 从第 4 直接跳到第 1，一天 +1,600，翻了一倍多。前三名仍是喂给 Agent 的上下文资产，合计 +3,689 星。",
+  "kicker": "每日开源项目速览",
+  "overview": "icm-architect以2810星空降榜首，约为第2名的2.4倍；本期11条页面8席为上次留档项目，两席由尾部升入前十，本地AI工具密集，Top10合计新增8462星。",
   "trends": [
-    "连续两日 10 个项目完全重合，仅换位",
-    "awesome-design-md 一天 +1,600，跃居第一",
-    "本地推理三席：Strata / unsloth / llama.cpp"
+    "榜首 +2810 星空降",
+    "8 席上次已在页面",
+    "合计 +8462 星"
   ],
   "items": [
     {
       "rank": 1,
-      "repo": "VoltAgent/awesome-design-md",
-      "owner": "VoltAgent",
-      "name": "awesome-design-md",
-      "lang": "暂无数据",
-      "new_stars": 1600,
-      "total_stars": 135029,
-      "one_liner": "134 份品牌设计体系，Agent 照着出同款 UI",
-      "display": "awesome-design-md"
+      "repo": "RinDig/icm-architect",
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "lang": "Python",
+      "new_stars": 2810,
+      "total_stars": 6649,
+      "one_liner": "把流程与想法设计成文件夹式 Agent 架构",
+      "display": "icm-architect"
     },
     {
       "rank": 2,
-      "repo": "mattpocock/skills",
-      "owner": "mattpocock",
-      "name": "skills",
-      "lang": "Shell",
-      "new_stars": 1125,
-      "total_stars": 340626,
-      "one_liner": "Matt Pocock 的工程技能库，照抄就能用",
-      "display": "skills"
+      "repo": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "name": "Strata",
+      "lang": "C++",
+      "new_stars": 1171,
+      "total_stars": 52686,
+      "one_liner": "在消费级硬件本地运行大模型的推理引擎",
+      "display": "Strata"
     },
     {
       "rank": 3,
@@ -39,21 +39,21 @@
       "owner": "thesysdev",
       "name": "openui",
       "lang": "TypeScript",
-      "new_stars": 964,
-      "total_stars": 18400,
-      "one_liner": "生成式 UI 开放标准，让模型直接吐界面",
+      "new_stars": 1055,
+      "total_stars": 18755,
+      "one_liner": "流式生成结构化 UI 的开源框架",
       "display": "openui"
     },
     {
       "rank": 4,
-      "repo": "Niko1221/Strata",
-      "owner": "Niko1221",
-      "name": "Strata",
-      "lang": "C++",
-      "new_stars": 804,
-      "total_stars": 52194,
-      "one_liner": "消费级硬件一键跑大模型的推理引擎",
-      "display": "Strata"
+      "repo": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "name": "VoiceStudio",
+      "lang": "Python",
+      "new_stars": 756,
+      "total_stars": 123847,
+      "one_liner": "本地运行的开源语音克隆与配音工具",
+      "display": "VoiceStudio"
     },
     {
       "rank": 5,
@@ -61,79 +61,79 @@
       "owner": "Infisical",
       "name": "infisical",
       "lang": "TypeScript",
-      "new_stars": 499,
-      "total_stars": 32076,
-      "one_liner": "开源密钥与证书管理，也管 Agent 凭证",
+      "new_stars": 702,
+      "total_stars": 32279,
+      "one_liner": "密钥、证书与 AI Agent 访问安全平台",
       "display": "infisical"
     },
     {
       "rank": 6,
-      "repo": "Alishahryar1/free-claude-code",
-      "owner": "Alishahryar1",
-      "name": "free-claude-code",
-      "lang": "Python",
-      "new_stars": 397,
-      "total_stars": 77427,
-      "one_liner": "用免费额度跑十余种编码 Agent",
-      "display": "free-claude-code"
-    },
-    {
-      "rank": 7,
-      "repo": "ChromeDevTools/chrome-devtools-mcp",
-      "owner": "ChromeDevTools",
-      "name": "chrome-devtools-mcp",
-      "lang": "TypeScript",
-      "new_stars": 345,
-      "total_stars": 61055,
-      "one_liner": "给编码 Agent 装上 Chrome 调试工具",
-      "display": "chrome-devtools-mcp"
-    },
-    {
-      "rank": 8,
-      "repo": "bitcoin/bitcoin",
-      "owner": "bitcoin",
-      "name": "bitcoin",
-      "lang": "C++",
-      "new_stars": 307,
-      "total_stars": 91345,
-      "one_liner": "比特币核心客户端，十六年老项目",
-      "display": "bitcoin"
-    },
-    {
-      "rank": 9,
-      "repo": "cursor/plugins",
-      "owner": "cursor",
-      "name": "plugins",
-      "lang": "TypeScript",
-      "new_stars": 274,
-      "total_stars": 21950,
-      "one_liner": "Cursor 插件规范与官方插件",
-      "display": "plugins"
-    },
-    {
-      "rank": 10,
       "repo": "unslothai/unsloth",
       "owner": "unslothai",
       "name": "unsloth",
       "lang": "Python",
-      "new_stars": 181,
-      "total_stars": 81297,
-      "one_liner": "本地跑与微调大模型的一站式 UI",
+      "new_stars": 476,
+      "total_stars": 81435,
+      "one_liner": "本地运行与微调大模型的桌面应用",
       "display": "unsloth"
+    },
+    {
+      "rank": 7,
+      "repo": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "name": "openworker",
+      "lang": "Python",
+      "new_stars": 423,
+      "total_stars": 21066,
+      "one_liner": "桌面 AI 同事应用与 Agent 开发 SDK",
+      "display": "openworker"
+    },
+    {
+      "rank": 8,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "new_stars": 405,
+      "total_stars": 61175,
+      "one_liner": "让编码 Agent 调用 Chrome DevTools",
+      "display": "chrome-devtools-mcp"
+    },
+    {
+      "rank": 9,
+      "repo": "ArnasDon/wacrm",
+      "owner": "ArnasDon",
+      "name": "wacrm",
+      "lang": "TypeScript",
+      "new_stars": 357,
+      "total_stars": 3410,
+      "one_liner": "可自托管的开源 WhatsApp CRM 模板",
+      "display": "wacrm"
+    },
+    {
+      "rank": 10,
+      "repo": "jundot/omlx",
+      "owner": "jundot",
+      "name": "omlx",
+      "lang": "Python",
+      "new_stars": 307,
+      "total_stars": 24609,
+      "one_liner": "Mac 上带分层 KV 缓存的 LLM 推理服务",
+      "display": "omlx"
     }
   ],
-  "note_title": "同一批项目头名换人",
+  "note_title": "GitHub 飙升榜｜榜首 +2810 星",
   "hashtags": [
-    "#程序员",
-    "#Github热门",
+    "#GitHub",
     "#开源项目",
-    "#AI编程",
-    "#技术分享",
-    "#效率工具"
+    "#开发者",
+    "#AIAgent",
+    "#程序员",
+    "#技术分享"
   ],
   "sources": [
     "https://github.com/trending?since=daily",
     "https://docs.github.com/rest/repos/repos"
   ],
-  "disclaimer": "数据口径：GitHub Trending 日榜 stars today（滚动 24 小时），按当日新增 star 降序；页面本次仅返回 14 条，未覆盖第 15–25 名。总 star 与许可证取自 GitHub REST API，为抓取时数值。"
+  "disclaimer": "按本次页面 stars today 降序取前 10 条；页面实际返回 11 条，前 10 条新增星与总星均可核实、无缺失条目，故取满 10 条；未入榜 1 条为 bitcoin/bitcoin +276；同分按页面顺序（本期无同分）。"
 }

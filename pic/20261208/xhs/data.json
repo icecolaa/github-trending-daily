@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-08",
+  "window": "GitHub Trending · daily · 2026-12-08 08:57 UTC+8",
+  "headline": "榜首新增 2852 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "Strata以2852星登顶，较上次留档放大约2.4倍；Top10中Strata、magnitude、basalt三席为本地推理引擎，合计新增4401星，本地与端侧AI成主线。",
+  "trends": [
+    "榜首 Strata +2852 星",
+    "本地推理引擎占三席",
+    "合计新增 +11331 星"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "name": "Strata",
+      "lang": "C++",
+      "new_stars": 2852,
+      "total_stars": 56221,
+      "one_liner": "在消费级硬件本地运行大模型的桌面推理引擎",
+      "display": "Strata"
+    },
+    {
+      "rank": 2,
+      "repo": "lukasz-madon/awesome-remote-job",
+      "owner": "lukasz-madon",
+      "name": "awesome-remote-job",
+      "lang": "未标注",
+      "new_stars": 1780,
+      "total_stars": 54272,
+      "one_liner": "远程工作与求职资源精选清单",
+      "display": "awesome-remote-job"
+    },
+    {
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "lang": "TypeScript",
+      "new_stars": 1306,
+      "total_stars": 20599,
+      "one_liner": "流式生成结构化 UI 的开源框架",
+      "display": "openui"
+    },
+    {
+      "rank": 4,
+      "repo": "RinDig/icm-architect",
+      "owner": "RinDig",
+      "name": "icm-architect",
+      "lang": "Python",
+      "new_stars": 1293,
+      "total_stars": 8825,
+      "one_liner": "把流程与想法设计成文件夹式 Agent 架构",
+      "display": "icm-architect"
+    },
+    {
+      "rank": 5,
+      "repo": "magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "lang": "Rust",
+      "new_stars": 1026,
+      "total_stars": 11778,
+      "one_liner": "跨 GPU/内存/SSD 本地运行大模型",
+      "display": "magnitude"
+    },
+    {
+      "rank": 6,
+      "repo": "tt-a1i/archify",
+      "owner": "tt-a1i",
+      "name": "archify",
+      "lang": "JavaScript",
+      "new_stars": 712,
+      "total_stars": 105448,
+      "one_liner": "把想法、计划或代码库转成可交互图示",
+      "display": "archify"
+    },
+    {
+      "rank": 7,
+      "repo": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "lang": "Python",
+      "new_stars": 684,
+      "total_stars": 8531,
+      "one_liner": "面向红队的自主攻击链 Agent",
+      "display": "Decepticon"
+    },
+    {
+      "rank": 8,
+      "repo": "Infisical/infisical",
+      "owner": "Infisical",
+      "name": "infisical",
+      "lang": "TypeScript",
+      "new_stars": 582,
+      "total_stars": 33078,
+      "one_liner": "密钥、证书与 AI Agent 访问安全平台",
+      "display": "infisical"
+    },
+    {
+      "rank": 9,
+      "repo": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "name": "bitcoin",
+      "lang": "C++",
+      "new_stars": 573,
+      "total_stars": 92064,
+      "one_liner": "比特币核心节点与钱包实现",
+      "display": "bitcoin"
+    },
+    {
+      "rank": 10,
+      "repo": "jesdga95/basalt",
+      "owner": "jesdga95",
+      "name": "basalt",
+      "lang": "C++",
+      "new_stars": 523,
+      "total_stars": 4024,
+      "one_liner": "面向 NVIDIA Blackwell 的本地推理引擎",
+      "display": "basalt"
+    }
+  ],
+  "note_title": "GitHub 飙升榜｜榜首 +2852 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI推理",
+    "#程序员",
+    "#技术分享"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按本次页面 stars today 降序取前 10 条；页面实际返回 16 条，前 10 条新增星与总星均可核实、无缺失条目，故取满 10 条；未入榜 6 条以 unslothai/unsloth +483 起；同分按页面顺序（本期无同分）。"
+}

@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-09",
+  "window": "GitHub Trending · daily · 2026-12-09 20:32 UTC+8",
+  "headline": "榜首新增 1585 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "magnitude以1585星登顶，较上次留档放大约1.5倍；前两席为本地推理引擎与Agent记忆系统，合计+3148星近全榜一半，本地与端侧AI及编码Agent工具链成主线。",
+  "trends": [
+    "magnitude 登顶 +1585 星",
+    "本地与端侧 AI 成主线",
+    "Top10 合计 +6344 星"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "name": "magnitude",
+      "lang": "Rust",
+      "new_stars": 1585,
+      "total_stars": 14036,
+      "one_liner": "跨显存/内存/SSD 跑大模型的本地推理引擎",
+      "display": "magnitude"
+    },
+    {
+      "rank": 2,
+      "repo": "hindsightai/hindsight",
+      "owner": "hindsightai",
+      "name": "hindsight",
+      "lang": "Python",
+      "new_stars": 1563,
+      "total_stars": 66954,
+      "one_liner": "让 Agent 随时间学习的长期记忆系统",
+      "display": "hindsight"
+    },
+    {
+      "rank": 3,
+      "repo": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "lang": "Python",
+      "new_stars": 602,
+      "total_stars": 9512,
+      "one_liner": "面向红队的自主渗透攻击链 Agent",
+      "display": "Decepticon"
+    },
+    {
+      "rank": 4,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "name": "chrome-devtools-mcp",
+      "lang": "TypeScript",
+      "new_stars": 577,
+      "total_stars": 62604,
+      "one_liner": "让编码 Agent 操控 Chrome 的 MCP 服务",
+      "display": "chrome-devtools-mcp"
+    },
+    {
+      "rank": 5,
+      "repo": "ruvnet/ruflo",
+      "owner": "ruvnet",
+      "name": "ruflo",
+      "lang": "TypeScript",
+      "new_stars": 470,
+      "total_stars": 83628,
+      "one_liner": "Claude Code 多 Agent 集群编排框架",
+      "display": "ruflo"
+    },
+    {
+      "rank": 6,
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "name": "locally-uncensored",
+      "lang": "TypeScript",
+      "new_stars": 463,
+      "total_stars": 5773,
+      "one_liner": "集成聊天/绘图/视频/编码的本地 AI 工作台",
+      "display": "locally-uncensored"
+    },
+    {
+      "rank": 7,
+      "repo": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "lang": "Python",
+      "new_stars": 344,
+      "total_stars": 82689,
+      "one_liner": "本地运行并训练大模型与扩散模型的桌面应用",
+      "display": "unsloth"
+    },
+    {
+      "rank": 8,
+      "repo": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "name": "LangBot",
+      "lang": "Python",
+      "new_stars": 282,
+      "total_stars": 20289,
+      "one_liner": "多平台即时通讯 Agent 机器人的开发平台",
+      "display": "LangBot"
+    },
+    {
+      "rank": 9,
+      "repo": "ethanplusai/sellbird",
+      "owner": "ethanplusai",
+      "name": "sellbird",
+      "lang": "Python",
+      "new_stars": 241,
+      "total_stars": 9371,
+      "one_liner": "自动找客户、写冷邮件并处理回复的外联平台",
+      "display": "sellbird"
+    },
+    {
+      "rank": 10,
+      "repo": "XiaomingX/ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "name": "ai-money-maker-handbook",
+      "lang": "CSS",
+      "new_stars": 217,
+      "total_stars": 9336,
+      "one_liner": "AI 副业赚钱方法、工具与案例的中文合集",
+      "display": "ai-money-maker-handbook"
+    }
+  ],
+  "note_title": "GitHub 飙升榜｜榜首 +1585 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI",
+    "#开源工具",
+    "#程序员"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按本次页面 stars today 降序取前 10 条；页面实际返回 13 条，前 10 条新增星与总星均可核实、无缺失条目，故取满 10 条；未入榜 3 条以 elastic/elasticsearch +196 起；同分按页面顺序（本期无同分）。"
+}

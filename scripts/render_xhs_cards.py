@@ -497,12 +497,60 @@ def find_chrome(explicit=None):
               "/usr/bin/google-chrome", "/usr/bin/chromium"]:
         if Path(p).exists():
             return p
+    # 云端环境没有系统 Chrome 时，用 Agent Reach 的 Chromium
+    cloak = sorted(Path.home().glob(".agent-reach/cloak-binaries/chromium-*/chrome"))
+    if cloak:
+        return str(cloak[-1])
     raise SystemExit("找不到 Chrome/Edge，请用 --chrome 指定路径")
 
 
+_VIEWPORT_OFFSET = {}
+
+
+def _viewport_offset(chrome, work_dir, size):
+    """量出 --window-size 与实际 innerWidth/innerHeight 的差。
+
+    有些 Chromium（如云端 CloakBrowser）headless 下会预留约 121px 浏览器
+    UI 高度：window-size=1080,1440 时 innerHeight 只有 1319，页面底部
+    （页脚、统计标签、口径说明）就被画布裁掉，截图下方还多一条空白。
+    先探一次差值，截图时把窗口相应放大，再裁回目标尺寸。
+    """
+    key = (chrome, size)
+    if key in _VIEWPORT_OFFSET:
+        return _VIEWPORT_OFFSET[key]
+    offset = (0, 0)
+    probe = work_dir / "_viewport_probe.html"
+    try:
+        probe.write_text(
+            "<!doctype html><body><script>"
+            "document.body.textContent='VIEWPORT '+innerWidth+'x'+innerHeight"
+            "</script></body>", encoding="utf-8")
+        r = subprocess.run(
+            [chrome, "--headless", "--disable-gpu", "--no-sandbox",
+             "--force-device-scale-factor=1",
+             f"--window-size={size[0]},{size[1]}",
+             "--virtual-time-budget=1800",
+             f"--user-data-dir={work_dir / '_profile_probe'}",
+             "--dump-dom", probe.as_uri()],
+            capture_output=True, timeout=90)
+        m = re.search(r"VIEWPORT (\d+)x(\d+)",
+                      r.stdout.decode("utf-8", "ignore"))
+        if m:
+            offset = (max(0, size[0] - int(m.group(1))),
+                      max(0, size[1] - int(m.group(2))))
+    except (OSError, subprocess.SubprocessError):
+        offset = (0, 0)
+    finally:
+        probe.unlink(missing_ok=True)
+    _VIEWPORT_OFFSET[key] = offset
+    return offset
+
+
 def shoot(chrome, html_path, png_path, idx, size=(W, H)):
+    off_w, off_h = _viewport_offset(chrome, html_path.parent, size)
+    win = (size[0] + off_w, size[1] + off_h)
     cmd = [chrome, "--headless", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
-           "--force-device-scale-factor=1", f"--window-size={size[0]},{size[1]}",
+           "--force-device-scale-factor=1", f"--window-size={win[0]},{win[1]}",
            "--virtual-time-budget=1800", f"--user-data-dir={html_path.parent / ('_profile' + str(idx))}",
            f"--screenshot={png_path}", html_path.as_uri()]
     r = subprocess.run(cmd, capture_output=True, timeout=90)
@@ -510,11 +558,19 @@ def shoot(chrome, html_path, png_path, idx, size=(W, H)):
         raise RuntimeError(f"截图失败: {png_path.name}\n{r.stderr.decode('utf-8', 'ignore')[-600:]}")
     try:
         from PIL import Image
-        with Image.open(png_path) as im:
-            if im.size != size:
-                raise RuntimeError(f"{png_path.name} 尺寸异常 {im.size}，应为 {size}")
     except ImportError:
-        pass
+        if off_w or off_h:
+            raise RuntimeError("截图窗口有 UI 高度差且缺少 Pillow，无法裁回目标尺寸，拒绝产出底部截断图")
+        return
+    with Image.open(png_path) as im:
+        if im.size != size:
+            if im.size[0] >= size[0] and im.size[1] >= size[1]:
+                im.crop((0, 0, size[0], size[1])).save(png_path)
+            else:
+                raise RuntimeError(f"{png_path.name} 尺寸异常 {im.size}，应为 {size}")
+    with Image.open(png_path) as im:
+        if im.size != size:
+            raise RuntimeError(f"{png_path.name} 尺寸异常 {im.size}，应为 {size}")
 
 
 def main():

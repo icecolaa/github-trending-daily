@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-23",
+  "window": "GitHub Trending · daily · 2026-12-23 20:29 UTC+8",
+  "headline": "榜首新增 2976 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "NVIDIA 新开源的 NOCA 以 2976 星新进登顶，Top10 合计 +11058 星。五席新进、五席连续在榜，Python 独占六席，Agent 工具仍是主线。",
+  "trends": [
+    "NOCA 新进即登顶",
+    "五席新进洗牌过半",
+    "Python 独占六席"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/NOCA",
+      "owner": "NVIDIA",
+      "name": "NOCA",
+      "lang": "Python",
+      "new_stars": 2976,
+      "total_stars": 10144,
+      "one_liner": "在隔离机器上跑桌面与浏览器 Agent",
+      "display": "NOCA"
+    },
+    {
+      "rank": 2,
+      "repo": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "name": "cinetic",
+      "lang": "TypeScript",
+      "new_stars": 1287,
+      "total_stars": 11091,
+      "one_liner": "让编码 Agent 按简报生成电影级动效短片",
+      "display": "cinetic"
+    },
+    {
+      "rank": 3,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "lang": "Python",
+      "new_stars": 1255,
+      "total_stars": 167960,
+      "one_liner": "给编码 Agent 的跨平台 UI/UX 设计智能",
+      "display": "ui-ux-pro-max-skill"
+    },
+    {
+      "rank": 4,
+      "repo": "google/GNM",
+      "owner": "google",
+      "name": "GNM",
+      "lang": "Python",
+      "new_stars": 1059,
+      "total_stars": 8704,
+      "one_liner": "谷歌开源的 3D 参数化人体模型与感知栈",
+      "display": "GNM"
+    },
+    {
+      "rank": 5,
+      "repo": "hacksider/Deep-Live-Cam",
+      "owner": "hacksider",
+      "name": "Deep-Live-Cam",
+      "lang": "Python",
+      "new_stars": 858,
+      "total_stars": 101177,
+      "one_liner": "单图实时换脸，须经同意并标注",
+      "display": "Deep-Live-Cam"
+    },
+    {
+      "rank": 6,
+      "repo": "google-research/harness2",
+      "owner": "google-research",
+      "name": "harness2",
+      "lang": "Python",
+      "new_stars": 839,
+      "total_stars": 32794,
+      "one_liner": "递归优化 Agent 的 Harness 框架",
+      "display": "harness2"
+    },
+    {
+      "rank": 7,
+      "repo": "openhackai/OpenHack",
+      "owner": "openhackai",
+      "name": "OpenHack",
+      "lang": "TypeScript",
+      "new_stars": 821,
+      "total_stars": 5416,
+      "one_liner": "本地 AI 安全扫描器，支持源码审查与渗透测试",
+      "display": "OpenHack"
+    },
+    {
+      "rank": 8,
+      "repo": "HKUDS/Vibe-Trading",
+      "owner": "HKUDS",
+      "name": "Vibe-Trading",
+      "lang": "Python",
+      "new_stars": 744,
+      "total_stars": 42837,
+      "one_liner": "港大开源的个人交易 Agent",
+      "display": "Vibe-Trading"
+    },
+    {
+      "rank": 9,
+      "repo": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "name": "anarlog",
+      "lang": "Rust",
+      "new_stars": 648,
+      "total_stars": 13558,
+      "one_liner": "本地优先的 AI 会议笔记，免机器人入会",
+      "display": "anarlog"
+    },
+    {
+      "rank": 10,
+      "repo": "MengTo/Skills",
+      "owner": "MengTo",
+      "name": "Skills",
+      "lang": "HTML",
+      "new_stars": 571,
+      "total_stars": 13421,
+      "one_liner": "面向设计师与开发者的 Agent 技能集",
+      "display": "Skills"
+    }
+  ],
+  "note_title": "GitHub 飙升榜｜榜首 +2976 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI",
+    "#开源工具",
+    "#程序员"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按本次页面 stars today 降序取前 10 条；页面实际返回 20 条，前 10 条新增星与总星均可核实、无缺失条目，故取满 10 条；未入榜 10 条（agentic-awesome-skills +539、pi +534、garak +508、transitions.dev +495、3FS +494、google/skills +430、open-code-review +419、bootstrap +310、vite +291、jcode +269）；同分按页面顺序（本期无同分）；总 star 为 REST API 精确整数；五席连续在榜、五席新进。"
+}

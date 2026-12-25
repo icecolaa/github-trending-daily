@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-25",
+  "window": "GitHub Trending · daily · 2026-12-25 20:29 UTC+8",
+  "fetched_at": "2026-12-25T20:29:00+08:00",
+  "api_verified_at": "2026-12-25T20:30:00+08:00",
+  "headline": "榜首新增 2386 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "dsh-Go 新进登顶，手机里跑编码 Agent 成今日最大看点。Top10 合计 +9777 星，五席连续在榜、五席新进，Agent 工具仍占大半席位。",
+  "trends": [
+    "dsh-Go 新进登顶",
+    "五席连续五席新进",
+    "Agent 工具占大半"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "name": "dsh-Go",
+      "lang": "Dart",
+      "new_stars": 2386,
+      "total_stars": 76539,
+      "one_liner": "把编码 Agent 装进口袋，手机也能遥控电脑",
+      "display": "dsh-Go"
+    },
+    {
+      "rank": 2,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "lang": "Python",
+      "new_stars": 1963,
+      "total_stars": 171096,
+      "one_liner": "给编码 Agent 的跨平台 UI/UX 设计智能",
+      "display": "ui-ux-pro-max-skill"
+    },
+    {
+      "rank": 3,
+      "repo": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "lang": "Python",
+      "new_stars": 1522,
+      "total_stars": 10812,
+      "one_liner": "把网站逆向成类型化 API 客户端",
+      "display": "reverse-api-engineer"
+    },
+    {
+      "rank": 4,
+      "repo": "pingdotgg/t3code",
+      "owner": "pingdotgg",
+      "name": "t3code",
+      "lang": "TypeScript",
+      "new_stars": 1283,
+      "total_stars": 111612,
+      "one_liner": "一个界面管全部编码 Agent",
+      "display": "t3code"
+    },
+    {
+      "rank": 5,
+      "repo": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "name": "demolab",
+      "lang": "JavaScript",
+      "new_stars": 882,
+      "total_stars": 9812,
+      "one_liner": "Gemini 团队的演示技能与脚本库",
+      "display": "demolab"
+    },
+    {
+      "rank": 6,
+      "repo": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "lang": "Go",
+      "new_stars": 455,
+      "total_stars": 61088,
+      "one_liner": "阿里开源的混合架构代码审查工具",
+      "display": "open-code-review"
+    },
+    {
+      "rank": 7,
+      "repo": "armanlife/arman-vpn-client",
+      "owner": "armanlife",
+      "name": "arman-vpn-client",
+      "lang": "Go",
+      "new_stars": 396,
+      "total_stars": 2178,
+      "one_liner": "非官方 Firefox VPN 客户端，多平台可用",
+      "display": "arman-vpn-client"
+    },
+    {
+      "rank": 8,
+      "repo": "Gamer92000/echo-dot-assist",
+      "owner": "Gamer92000",
+      "name": "echo-dot-assist",
+      "lang": "C",
+      "new_stars": 308,
+      "total_stars": 3534,
+      "one_liner": "把 Echo 改成本地智能家居语音卫星",
+      "display": "echo-dot-assist"
+    },
+    {
+      "rank": 9,
+      "repo": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "lang": "TypeScript",
+      "new_stars": 301,
+      "total_stars": 25512,
+      "one_liner": "生成式 UI 的开放标准",
+      "display": "openui"
+    },
+    {
+      "rank": 10,
+      "repo": "pydantic/monty",
+      "owner": "pydantic",
+      "name": "monty",
+      "lang": "Rust",
+      "new_stars": 281,
+      "total_stars": 10033,
+      "one_liner": "Rust 写的 AI 代码安全 Python 沙箱",
+      "display": "monty"
+    }
+  ],
+  "note_title": "GitHub 飙升榜｜榜首 +2386 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI",
+    "#开源工具",
+    "#程序员"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按本次页面 stars today 降序取前 10 条；页面实际返回 14 条，前 10 条新增星与总星均可核实、无缺失条目，故取满 10 条；未入榜 4 条（litellm +267、agent-sprite-forge +127、mlflow +95、dsh-TUI +55）；同分按页面顺序（本期无同分）；总 star 为 REST API 精确整数；五席连续在榜、五席新进 Top10。"
+}

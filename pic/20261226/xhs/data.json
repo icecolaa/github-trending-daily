@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-26",
+  "window": "GitHub Trending · daily · 2026-12-26 20:28 UTC+8",
+  "fetched_at": "2026-12-26T20:28:00+08:00",
+  "api_verified_at": "2026-12-26T20:28:54+08:00",
+  "headline": "榜首新增 1526 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "Rxinns-video-museum 新进登顶，奇怪视频博物馆领跑。Top10 合计 +9531 星，五席连续在榜、五席新进，Python 独占五席，Agent 工具仍是主线。",
+  "trends": [
+    "奇怪视频博物馆登顶",
+    "五席连续五席新进",
+    "Python 独占五席"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "RxinnotRstar/Rxinns-video-museum",
+      "owner": "RxinnotRstar",
+      "name": "Rxinns-video-museum",
+      "lang": "JavaScript",
+      "new_stars": 1526,
+      "total_stars": 6006,
+      "one_liner": "收录奇怪视频的线上博物馆",
+      "display": "Rxinns-video-museum"
+    },
+    {
+      "rank": 2,
+      "repo": "kalil0321/reverse-api-engineer",
+      "owner": "kalil0321",
+      "name": "reverse-api-engineer",
+      "lang": "Python",
+      "new_stars": 1377,
+      "total_stars": 12171,
+      "one_liner": "把网站逆向成类型化 API 客户端",
+      "display": "reverse-api-engineer"
+    },
+    {
+      "rank": 3,
+      "repo": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "lang": "Python",
+      "new_stars": 1295,
+      "total_stars": 18795,
+      "one_liner": "AI 新闻雷达，生成中英双语日报",
+      "display": "Horizon"
+    },
+    {
+      "rank": 4,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "name": "ui-ux-pro-max-skill",
+      "lang": "Python",
+      "new_stars": 1280,
+      "total_stars": 172344,
+      "one_liner": "给编码 Agent 的 UI/UX 设计智能",
+      "display": "ui-ux-pro-max-skill"
+    },
+    {
+      "rank": 5,
+      "repo": "future-agi/future-agi",
+      "owner": "future-agi",
+      "name": "future-agi",
+      "lang": "Python",
+      "new_stars": 1180,
+      "total_stars": 6143,
+      "one_liner": "LLM 与 Agent 应用评测观测平台",
+      "display": "future-agi"
+    },
+    {
+      "rank": 6,
+      "repo": "thesysdev/openui",
+      "owner": "thesysdev",
+      "name": "openui",
+      "lang": "TypeScript",
+      "new_stars": 910,
+      "total_stars": 26398,
+      "one_liner": "生成式 UI 的开放标准",
+      "display": "openui"
+    },
+    {
+      "rank": 7,
+      "repo": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "name": "demolab",
+      "lang": "JavaScript",
+      "new_stars": 736,
+      "total_stars": 10534,
+      "one_liner": "Gemini 团队的演示技能与脚本库",
+      "display": "demolab"
+    },
+    {
+      "rank": 8,
+      "repo": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "lang": "Python",
+      "new_stars": 519,
+      "total_stars": 7699,
+      "one_liner": "把需求变成浏览器可玩的 2D 游戏",
+      "display": "agent-sprite-forge"
+    },
+    {
+      "rank": 9,
+      "repo": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "name": "open-code-review",
+      "lang": "Go",
+      "new_stars": 437,
+      "total_stars": 61519,
+      "one_liner": "阿里开源的混合架构代码审查工具",
+      "display": "open-code-review"
+    },
+    {
+      "rank": 10,
+      "repo": "meta/astryx",
+      "owner": "meta",
+      "name": "astryx",
+      "lang": "TypeScript",
+      "new_stars": 271,
+      "total_stars": 37629,
+      "one_liner": "Meta 开源的 Agent 就绪设计系统",
+      "display": "astryx"
+    }
+  ],
+  "note_title": "GitHub 飙升榜｜榜首 +1526 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI",
+    "#开源工具",
+    "#程序员"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按 stars today 降序取前 10 条；页面返回 14 条，未入榜 4 条最高 +251；总 star 为 API 精确整数；五席连续、五席新进。"
+}

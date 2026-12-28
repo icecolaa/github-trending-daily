@@ -319,8 +319,20 @@ def load_data(args):
     data.setdefault("trends", [])
     data.setdefault("hashtags", ["#程序员", "#Github热门", "#开源项目"])
     data.setdefault("sources", ["https://github.com/trending?since=daily"])
-    data.setdefault("note_title", f"GitHub飙升榜｜{data['date']} Top{len(items)}")
     data.setdefault("disclaimer", "数据口径：GitHub Trending 日榜 stars today，按当日新增 star 降序。")
+    # 公众号编辑器会把「Top10」里的 p1 误解析为图片引用，正文类文本一律写「Top 10」带空格
+    def clean_top(text):
+        return re.sub(r"\bTop(\d)", r"Top \1", str(text))
+
+    for key in ("headline", "subhead", "kicker", "overview", "disclaimer"):
+        data[key] = clean_top(data[key])
+    data["trends"] = [clean_top(t) for t in data["trends"]]
+    for it in items:
+        it["one_liner"] = clean_top(it["one_liner"])
+    # 发布文案标题固定带日期：GitHub 飙升榜 M月D日｜榜首 +XXXX 星
+    day = datetime.strptime(data["date"], "%Y-%m-%d")
+    top1 = items[0]["new_stars"] if items else 0
+    data["note_title"] = f"GitHub 飙升榜 {day.month}月{day.day}日｜榜首 +{top1} 星"
     return data
 
 

@@ -12,7 +12,7 @@
   1. 从 pic/<日期>/xhs/ 取 01~06 六张 PNG（按文件名排序，最多 20 张）
   2. 逐张上传为「永久图片素材」（material/add_material?type=image）拿 media_id
   3. 调 draft/add 建 article_type=newspic 的草稿，图片按顺序排好
-  4. 草稿正文＝今日概览 + Top10 逐条榜单（今日新增 / 一句话 / 语言 / 总 star）+ 话题标签，
+  4. 草稿正文＝今日概览 + Top 10 逐条榜单（今日新增 / 一句话 / 语言 / 总 star）+ 话题标签，
      取自当天 发布文案.md；缺文件时用 data.json 的 items 兜底拼装
   5. 把草稿 media_id 与图片清单记到 .build/wechat_drafts.json，防止同日重复推
 
@@ -147,11 +147,13 @@ def read_note(xhs_dir):
         tags = tags or " ".join(d.get("hashtags") or [])
         if not ranks and d.get("items"):
             ranks = rank_lines_from_items(d["items"])
-    return title.strip(), desc.strip(), ranks, tags.strip()
+    # 公众号编辑器会把「Top10」里的 p1 误解析为图片引用，入草稿前统一带空格
+    clean = lambda t: re.sub(r"\bTop(\d)", r"Top \1", t)
+    return clean(title.strip()), clean(desc.strip()), [clean(r) for r in ranks], tags.strip()
 
 
 def build_content(desc, ranks, tags, n_images):
-    """草稿正文：概览 → 当日完整榜单（Top10 逐条）→ 图片提示 → 话题。"""
+    """草稿正文：概览 → 当日完整榜单（Top 10 逐条）→ 图片提示 → 话题。"""
     parts = []
     if desc:
         parts.append(desc)

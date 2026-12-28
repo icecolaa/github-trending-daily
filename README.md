@@ -15,27 +15,26 @@
 
 ## 示例产物
 
-2026-11-04：Top10 合计 **+13,886** 星，榜首 `vercel-labs/agent-desktop` 单日 **+2,463** 星。
+2026-12-28：Top 10 合计 **+12,492** 星，榜首 `Panniantong/Agent-Reach` 单日 **+2,228** 星。
 
 | 封面 | 今日看点 | 榜单 |
 | --- | --- | --- |
-| ![封面](pic/20261104/xhs/01-封面.png) | ![今日看点](pic/20261104/xhs/02-今日看点.png) | ![榜单](pic/20261104/xhs/03-榜单-01-04.png) |
+| ![封面](pic/20261228/xhs/01-封面.png) | ![今日看点](pic/20261228/xhs/02-今日看点.png) | ![榜单](pic/20261228/xhs/03-榜单-01-04.png) |
 
-完整一套 6 张在 [`pic/20261104/xhs/`](pic/20261104/xhs/)，发布文案在 [`发布文案.md`](pic/20261104/xhs/发布文案.md)。
+完整一套 6 张在 [`pic/20261228/xhs/`](pic/20261228/xhs/)，发布文案在 [`发布文案.md`](pic/20261228/xhs/发布文案.md)。
 
 ## 每天怎么跑
 
 | 时间 | 位置 | 做什么 | 产物 |
 | --- | --- | --- | --- |
-| 08:45 | 云端 | 抓榜单，写详情报告 + 图文文案 + 结构化数据块 | 消息推送正文 |
-| 20:30 | 本机 | 独立抓榜 → 写简报 → 渲染和验收竖版图及公众号安全封面 → 推贴图草稿 → 同步双远端 | `articles/src/<日期>-github.md`、`pic/<日期>/xhs/`、`pic/<日期>/wechat/`、公众号草稿 |
+| 20:30 | 定时任务 | 抓 GitHub Trending 日榜 → GitHub REST API 核对 → 写简报 → 渲染并逐张验收竖版图及公众号安全封面 → 公众号后台建贴图草稿（只存草稿，发表由人工完成）→ 同步 GitHub / Gitee 双远端 | `articles/src/<日期>-github.md`、`pic/<日期>/xhs/`、`pic/<日期>/wechat/`、公众号草稿 |
 
-时间均为北京时间。云端任务负责推送文字。本机任务需要电脑开机、WorkBuddy 可运行且出口 IP 在公众号白名单内。编辑现有「GitHub 飙升榜 · 每日本机流水线」任务，将任务正文替换为 [本机定时任务提示词](本机定时任务-提示词.txt)，沿用每天 20:30 的计划。
+时间均为北京时间。公众号草稿走后台网页保存并选合集「GitHub 飙升榜」，不自动发表。
 
 有当天简报时，可单独运行素材流程。竖版卡片张数随榜单分页变化。
 
 ```powershell
-python -X utf8 scripts/build_wechat_daily.py --date 20261109 --dry-run
+python -X utf8 scripts/build_wechat_daily.py --date 20261228 --dry-run
 python -X utf8 scripts/build_wechat_daily.py
 python -X utf8 scripts/build_wechat_daily.py --draft
 ```
@@ -54,7 +53,7 @@ python -X utf8 scripts/build_wechat_daily.py --draft
 | IP 白名单 | 本机出口 IP 必须加进公众号「设置与开发 → 基本配置 → IP白名单」，否则报 40164 |
 | 幂等 | 同日重复运行会跳过（退出码 3）；要重建用 `--force`，建议先删旧草稿避免重复 |
 | 配额 | 图片走「永久图片素材」，账号有总量上限（约 5000），一天 7 张，后台可定期清理旧素材 |
-| 依赖 | 需要 `requests`；标题与正文取自当天的 `发布文案.md`（正文＝概览 + Top10 逐条榜单 + 图片提示 + 话题），缺文件时从 `data.json` 兜底拼装，可用 `--title` / `--desc` 覆盖 |
+| 依赖 | 需要 `requests`；标题与正文取自当天的 `发布文案.md`（正文＝概览 + Top 10 逐条榜单 + 图片提示 + 话题），缺文件时从 `data.json` 兜底拼装，可用 `--title` / `--desc` 覆盖 |
 
 ### 合集（重要限制）
 
@@ -88,10 +87,10 @@ scripts/
 
 ```bash
 # 从简报里抠出数据块，生成整组图文
-python scripts/render_xhs_cards.py --from-md articles/src/20261104-github.md
+python scripts/render_xhs_cards.py --from-md articles/src/20261228-github.md
 
 # 也可以直接喂 JSON
-python scripts/render_xhs_cards.py --data articles/src/20261104-github-trending-xhs.json
+python scripts/render_xhs_cards.py --data pic/20261228/xhs/data.json
 
 # 深色主题 / 每页 3 个项目 / 指定输出目录
 python scripts/render_xhs_cards.py --from-md <file> --theme dark --per-page 3 --out pic/xxx
@@ -100,14 +99,14 @@ python scripts/render_xhs_cards.py --from-md <file> --theme dark --per-page 3 --
 python scripts/push_wechat_newspic.py --date 20261105
 
 # 提交并同步到所有远端
-python scripts/sync_remotes.py --message "daily: 2026-11-04 GitHub 飙升榜 Top10"
+python scripts/sync_remotes.py --message "daily: 2026-12-28 GitHub 飙升榜"
 ```
 
 出图依赖本机 Chrome 或 Edge 的无头截图能力，中文字体用系统微软雅黑。
 
 ## 图文规格
 
-- 1080×1440，共 6 张：封面 / 今日看点（含 Top5 涨星条形图）/ 榜单 3 页 / 结尾
+- 1080×1440，共 6 张：封面 / 今日看点（含 Top 5 涨星条形图）/ 榜单 3 页 / 结尾
 - 长仓库名自动缩字号，不折行、不截断
 - 同目录附带 `发布文案.md`（标题 + 逐条点评 + 话题标签）、`预览.html`、`data.json`
 

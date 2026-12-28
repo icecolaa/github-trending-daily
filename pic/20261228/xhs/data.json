@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-28",
+  "window": "GitHub Trending · daily · 2026-12-28 20:27 UTC+8",
+  "fetched_at": "2026-12-28T20:27:39+08:00",
+  "api_verified_at": "2026-12-28T20:28:27+08:00",
+  "headline": "榜首新增 2228 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "Agent-Reach 连续第二天登顶，单日 +2228 星。Top10 合计 +12492 星，七席连续在榜、三席新进，Python 独占七席，Agent 工具包揽前五。",
+  "trends": [
+    "Agent-Reach 连庄榜首",
+    "七席连续在榜",
+    "Python 独占七席"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "lang": "Python",
+      "new_stars": 2228,
+      "total_stars": 127959,
+      "one_liner": "给 AI Agent 一双看全网的眼睛",
+      "display": "Agent-Reach"
+    },
+    {
+      "rank": 2,
+      "repo": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "lang": "Python",
+      "new_stars": 1851,
+      "total_stars": 22126,
+      "one_liner": "AI 新闻雷达，生成中英双语日报",
+      "display": "Horizon"
+    },
+    {
+      "rank": 3,
+      "repo": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "lang": "Python",
+      "new_stars": 1547,
+      "total_stars": 26866,
+      "one_liner": "红队自主渗透 Agent",
+      "display": "Decepticon"
+    },
+    {
+      "rank": 4,
+      "repo": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "lang": "Python",
+      "new_stars": 1490,
+      "total_stars": 10007,
+      "one_liner": "把需求变成浏览器可玩的 2D 游戏",
+      "display": "agent-sprite-forge"
+    },
+    {
+      "rank": 5,
+      "repo": "thisnick/agent-wechat",
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "lang": "Rust",
+      "new_stars": 1183,
+      "total_stars": 2883,
+      "one_liner": "开源微信客户端，面向 AI Agent",
+      "display": "agent-wechat"
+    },
+    {
+      "rank": 6,
+      "repo": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "lang": "Python",
+      "new_stars": 1076,
+      "total_stars": 87818,
+      "one_liner": "把复杂文档转成 LLM 就绪的 Markdown",
+      "display": "MinerU"
+    },
+    {
+      "rank": 7,
+      "repo": "lusor-ai/lusor",
+      "owner": "lusor-ai",
+      "name": "lusor",
+      "lang": "TypeScript",
+      "new_stars": 922,
+      "total_stars": 2220,
+      "one_liner": "把 Agent 部署到云端真机手机",
+      "display": "lusor"
+    },
+    {
+      "rank": 8,
+      "repo": "sergebulaev/linkedin-skills",
+      "owner": "sergebulaev",
+      "name": "linkedin-skills",
+      "lang": "Python",
+      "new_stars": 911,
+      "total_stars": 8509,
+      "one_liner": "给 Claude 的 LinkedIn 运营技能集",
+      "display": "linkedin-skills"
+    },
+    {
+      "rank": 9,
+      "repo": "NVIDIA/warp",
+      "owner": "NVIDIA",
+      "name": "warp",
+      "lang": "Python",
+      "new_stars": 680,
+      "total_stars": 8430,
+      "one_liner": "GPU 加速仿真与机器学习框架",
+      "display": "warp"
+    },
+    {
+      "rank": 10,
+      "repo": "google/or-tools",
+      "owner": "google",
+      "name": "or-tools",
+      "lang": "C++",
+      "new_stars": 604,
+      "total_stars": 16272,
+      "one_liner": "谷歌开源的运筹优化工具集",
+      "display": "or-tools"
+    }
+  ],
+  "note_title": "GitHub 飙升榜｜榜首 +2228 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI",
+    "#开源工具",
+    "#程序员"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按 stars today 降序取前 10 条；页面返回 10 条；总 star 为 API 精确整数；七席连续、三席新进。"
+}

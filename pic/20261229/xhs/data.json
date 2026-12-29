@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-29",
+  "window": "GitHub Trending · daily · 2026-12-29 20:28 UTC+8",
+  "fetched_at": "2026-12-29T20:28:01+08:00",
+  "api_verified_at": "2026-12-29T20:28:17+08:00",
+  "headline": "榜首新增 2514 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "Decepticon 以 +2514 星登顶。Top 10 合计 +13941 星，五席连续在榜、五席新进，Python 占五席，Agent 工具仍是主线。",
+  "trends": [
+    "Decepticon 登顶",
+    "五席新进 Top 10",
+    "Python 占五席"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "lang": "Python",
+      "new_stars": 2514,
+      "total_stars": 29315,
+      "one_liner": "红队自主渗透 Agent",
+      "display": "Decepticon"
+    },
+    {
+      "rank": 2,
+      "repo": "HeyPuter/everything",
+      "owner": "HeyPuter",
+      "name": "everything",
+      "lang": "JavaScript",
+      "new_stars": 2380,
+      "total_stars": 16456,
+      "one_liner": "从零重写并开源全世界软件",
+      "display": "everything"
+    },
+    {
+      "rank": 3,
+      "repo": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "lang": "Python",
+      "new_stars": 2028,
+      "total_stars": 12081,
+      "one_liner": "把需求变成浏览器可玩的 2D 游戏",
+      "display": "agent-sprite-forge"
+    },
+    {
+      "rank": 4,
+      "repo": "thisnick/agent-wechat",
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "lang": "Rust",
+      "new_stars": 1875,
+      "total_stars": 4748,
+      "one_liner": "开源微信客户端，面向 AI Agent",
+      "display": "agent-wechat"
+    },
+    {
+      "rank": 5,
+      "repo": "Panniantong/Agent-Reach",
+      "owner": "Panniantong",
+      "name": "Agent-Reach",
+      "lang": "Python",
+      "new_stars": 1682,
+      "total_stars": 129584,
+      "one_liner": "给 AI Agent 一双看全网的眼睛",
+      "display": "Agent-Reach"
+    },
+    {
+      "rank": 6,
+      "repo": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "name": "Horizon",
+      "lang": "Python",
+      "new_stars": 1223,
+      "total_stars": 23285,
+      "one_liner": "AI 新闻雷达，生成中英双语日报",
+      "display": "Horizon"
+    },
+    {
+      "rank": 7,
+      "repo": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "lang": "Shell",
+      "new_stars": 1073,
+      "total_stars": 360074,
+      "one_liner": "给真实工程师用的 Agent 技能集",
+      "display": "skills"
+    },
+    {
+      "rank": 8,
+      "repo": "pbakaus/impeccable",
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "lang": "Rust",
+      "new_stars": 528,
+      "total_stars": 132495,
+      "one_liner": "给编码 Agent 的设计品味与审查",
+      "display": "impeccable"
+    },
+    {
+      "rank": 9,
+      "repo": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "lang": "Python",
+      "new_stars": 365,
+      "total_stars": 277165,
+      "one_liner": "会与你一起成长的 Agent",
+      "display": "hermes-agent"
+    },
+    {
+      "rank": 10,
+      "repo": "infiniflow/ragflow",
+      "owner": "infiniflow",
+      "name": "ragflow",
+      "lang": "Go",
+      "new_stars": 273,
+      "total_stars": 96400,
+      "one_liner": "Agent 原生 RAG 与上下文基础设施",
+      "display": "ragflow"
+    }
+  ],
+  "note_title": "GitHub 飙升榜 12月29日｜榜首 +2514 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI",
+    "#开源工具",
+    "#程序员"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按 stars today 降序取前 10 条；页面返回 11 条；总 star 为 API 精确整数；五席连续、五席新进。"
+}

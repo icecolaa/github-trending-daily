@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-30",
+  "window": "GitHub Trending · daily · 2026-12-30 20:26 UTC+8",
+  "fetched_at": "2026-12-30T20:26:54+08:00",
+  "api_verified_at": "2026-12-30T20:28:41+08:00",
+  "headline": "榜首新增 2631 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "cursor/plugins 以 +2631 星登顶。Top 10 合计 +14495 星，六席连续在榜、四席新进，Python 占五席，Agent 技能与工具仍是主线。",
+  "trends": [
+    "cursor/plugins 登顶",
+    "六席连续在榜",
+    "Python 占五席"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "cursor/plugins",
+      "owner": "cursor",
+      "name": "plugins",
+      "lang": "TypeScript",
+      "new_stars": 2631,
+      "total_stars": 31648,
+      "one_liner": "Cursor 插件规范与官方插件集",
+      "display": "plugins"
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "lang": "Python",
+      "new_stars": 2252,
+      "total_stars": 14288,
+      "one_liner": "把需求变成浏览器可玩的 2D 游戏",
+      "display": "agent-sprite-forge"
+    },
+    {
+      "rank": 3,
+      "repo": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "name": "Decepticon",
+      "lang": "Python",
+      "new_stars": 2028,
+      "total_stars": 31309,
+      "one_liner": "红队自主渗透 Agent",
+      "display": "Decepticon"
+    },
+    {
+      "rank": 4,
+      "repo": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "lang": "Shell",
+      "new_stars": 1703,
+      "total_stars": 361723,
+      "one_liner": "给真实工程师用的 Agent 技能集",
+      "display": "skills"
+    },
+    {
+      "rank": 5,
+      "repo": "togg53192-cmd/jailbreaks",
+      "owner": "togg53192-cmd",
+      "name": "jailbreaks",
+      "lang": "未标注",
+      "new_stars": 1158,
+      "total_stars": 32284,
+      "one_liner": "各类越狱提示词的清单汇总",
+      "display": "jailbreaks"
+    },
+    {
+      "rank": 6,
+      "repo": "pbakaus/impeccable",
+      "owner": "pbakaus",
+      "name": "impeccable",
+      "lang": "Rust",
+      "new_stars": 1077,
+      "total_stars": 133537,
+      "one_liner": "给编码 Agent 的设计品味与审查",
+      "display": "impeccable"
+    },
+    {
+      "rank": 7,
+      "repo": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "lang": "Python",
+      "new_stars": 1025,
+      "total_stars": 89294,
+      "one_liner": "把复杂文档转成 LLM 可读格式",
+      "display": "MinerU"
+    },
+    {
+      "rank": 8,
+      "repo": "thisnick/agent-wechat",
+      "owner": "thisnick",
+      "name": "agent-wechat",
+      "lang": "HTML",
+      "new_stars": 978,
+      "total_stars": 5698,
+      "one_liner": "开源微信客户端，面向 AI Agent",
+      "display": "agent-wechat"
+    },
+    {
+      "rank": 9,
+      "repo": "OpenBMB/VoxCPM",
+      "owner": "OpenBMB",
+      "name": "VoxCPM",
+      "lang": "Python",
+      "new_stars": 864,
+      "total_stars": 46360,
+      "one_liner": "无分词器多语种 TTS 与声音克隆",
+      "display": "VoxCPM"
+    },
+    {
+      "rank": 10,
+      "repo": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "name": "hermes-agent",
+      "lang": "Python",
+      "new_stars": 779,
+      "total_stars": 277882,
+      "one_liner": "会与你一起成长的 Agent",
+      "display": "hermes-agent"
+    }
+  ],
+  "note_title": "GitHub 飙升榜 12月30日｜榜首 +2631 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI",
+    "#开源工具",
+    "#程序员"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按 stars today 降序取前 10 条；页面返回 16 条；总 star 为 API 精确整数；六席连续、四席新进。"
+}

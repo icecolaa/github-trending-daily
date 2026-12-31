@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-31",
+  "window": "GitHub Trending · daily · 2026-12-31 20:27 UTC+8",
+  "fetched_at": "2026-12-31T20:27:00+08:00",
+  "api_verified_at": "2026-12-31T20:34:52+08:00",
+  "headline": "榜首新增 1777 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "nv-uefi-unlocker 以 +1777 星登顶，Top 10 合计 +9011 星。三席连续、七席新进，Python 占五席，硬件解锁与 AI 工具并列热门。",
+  "trends": [
+    "nv-uefi-unlocker 登顶",
+    "七席新进 Top 10",
+    "Python 占五席"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "lang": "Rust",
+      "new_stars": 1777,
+      "total_stars": 6959,
+      "one_liner": "UEFI 预驱动解锁 NVIDIA GPU",
+      "display": "nv-uefi-unlocker"
+    },
+    {
+      "rank": 2,
+      "repo": "shinyobjectz/raea",
+      "owner": "shinyobjectz",
+      "name": "raea",
+      "lang": "TypeScript",
+      "new_stars": 1489,
+      "total_stars": 9001,
+      "one_liner": "告诉 AI 做什么就渲染什么",
+      "display": "raea"
+    },
+    {
+      "rank": 3,
+      "repo": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "lang": "Shell",
+      "new_stars": 1482,
+      "total_stars": 363102,
+      "one_liner": "给真实工程师用的 Agent 技能集",
+      "display": "skills"
+    },
+    {
+      "rank": 4,
+      "repo": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "name": "agent-sprite-forge",
+      "lang": "Python",
+      "new_stars": 1251,
+      "total_stars": 15509,
+      "one_liner": "把需求变成浏览器可玩的 2D 游戏",
+      "display": "agent-sprite-forge"
+    },
+    {
+      "rank": 5,
+      "repo": "firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "lang": "TypeScript",
+      "new_stars": 1192,
+      "total_stars": 226923,
+      "one_liner": "给 Agent 接入全网的知识基础设施",
+      "display": "firecrawl"
+    },
+    {
+      "rank": 6,
+      "repo": "opendatalab/MinerU",
+      "owner": "opendatalab",
+      "name": "MinerU",
+      "lang": "Python",
+      "new_stars": 971,
+      "total_stars": 90233,
+      "one_liner": "把复杂文档转成 LLM 可读格式",
+      "display": "MinerU"
+    },
+    {
+      "rank": 7,
+      "repo": "bytedance/deer-flow",
+      "owner": "bytedance",
+      "name": "deer-flow",
+      "lang": "Python",
+      "new_stars": 329,
+      "total_stars": 88026,
+      "one_liner": "长周期 SuperAgent harness",
+      "display": "deer-flow"
+    },
+    {
+      "rank": 8,
+      "repo": "OpenBMB/MiniCPM-o",
+      "owner": "OpenBMB",
+      "name": "MiniCPM-o",
+      "lang": "Python",
+      "new_stars": 208,
+      "total_stars": 27858,
+      "one_liner": "边看边听边说、边想边行动",
+      "display": "MiniCPM-o"
+    },
+    {
+      "rank": 9,
+      "repo": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "lang": "TypeScript",
+      "new_stars": 178,
+      "total_stars": 55769,
+      "one_liner": "AI 渗透测试，实证漏洞可利用",
+      "display": "shannon"
+    },
+    {
+      "rank": 10,
+      "repo": "soxoj/maigret",
+      "owner": "soxoj",
+      "name": "maigret",
+      "lang": "Python",
+      "new_stars": 134,
+      "total_stars": 42609,
+      "one_liner": "按用户名从三万网站拼人物档案",
+      "display": "maigret"
+    }
+  ],
+  "note_title": "GitHub 飙升榜 12月31日｜榜首 +1777 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI",
+    "#开源工具",
+    "#程序员"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按 stars today 降序取前 10 条；页面返回 11 条；总 star 为 API 精确整数；三席连续、七席新进。"
+}

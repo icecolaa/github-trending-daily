@@ -1,0 +1,141 @@
+{
+  "date": "2027-01-01",
+  "window": "GitHub Trending · daily · 2027-01-01 20:27 UTC+8",
+  "fetched_at": "2027-01-01T20:27:00+08:00",
+  "api_verified_at": "2027-01-01T20:28:00+08:00",
+  "headline": "榜首新增 1568 星",
+  "subhead": "GitHub 飙升榜 Top 10",
+  "kicker": "每日开源项目速览",
+  "overview": "nv-uefi-unlocker 以 +1568 星蝉联榜首，Top 10 合计 +6411 星。六席连续在榜、四席新进，Python 占三席，安全与 Agent 工具热度不减。",
+  "trends": [
+    "nv-uefi-unlocker 蝉联榜首",
+    "六席连续、四席新进",
+    "Python 占三席"
+  ],
+  "items": [
+    {
+      "rank": 1,
+      "repo": "physicsdolphin/nv-uefi-unlocker",
+      "owner": "physicsdolphin",
+      "name": "nv-uefi-unlocker",
+      "lang": "Rust",
+      "new_stars": 1568,
+      "total_stars": 8481,
+      "one_liner": "UEFI 预驱动解锁 NVIDIA GPU",
+      "display": "nv-uefi-unlocker"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "owner": "mattpocock",
+      "name": "skills",
+      "lang": "Shell",
+      "new_stars": 1052,
+      "total_stars": 364117,
+      "one_liner": "给真实工程师用的 Agent 技能集",
+      "display": "skills"
+    },
+    {
+      "rank": 3,
+      "repo": "firecrawl/firecrawl",
+      "owner": "firecrawl",
+      "name": "firecrawl",
+      "lang": "TypeScript",
+      "new_stars": 912,
+      "total_stars": 227809,
+      "one_liner": "给 Agent 接入全网的知识基础设施",
+      "display": "firecrawl"
+    },
+    {
+      "rank": 4,
+      "repo": "soxoj/maigret",
+      "owner": "soxoj",
+      "name": "maigret",
+      "lang": "Python",
+      "new_stars": 683,
+      "total_stars": 43303,
+      "one_liner": "按用户名从三万网站拼人物档案",
+      "display": "maigret"
+    },
+    {
+      "rank": 5,
+      "repo": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "name": "shannon",
+      "lang": "TypeScript",
+      "new_stars": 450,
+      "total_stars": 56204,
+      "one_liner": "AI 渗透测试，实证漏洞可利用",
+      "display": "shannon"
+    },
+    {
+      "rank": 6,
+      "repo": "DavidHDev/react-bits",
+      "owner": "DavidHDev",
+      "name": "react-bits",
+      "lang": "JavaScript",
+      "new_stars": 374,
+      "total_stars": 56141,
+      "one_liner": "动画交互 React 组件库",
+      "display": "react-bits"
+    },
+    {
+      "rank": 7,
+      "repo": "OpenBMB/MiniCPM-o",
+      "owner": "OpenBMB",
+      "name": "MiniCPM-o",
+      "lang": "Python",
+      "new_stars": 365,
+      "total_stars": 28205,
+      "one_liner": "边看边听边说、边想边行动",
+      "display": "MiniCPM-o"
+    },
+    {
+      "rank": 8,
+      "repo": "google/osv-scanner",
+      "owner": "google",
+      "name": "osv-scanner",
+      "lang": "Go",
+      "new_stars": 358,
+      "total_stars": 12403,
+      "one_liner": "基于 OSV 数据的漏洞扫描器",
+      "display": "osv-scanner"
+    },
+    {
+      "rank": 9,
+      "repo": "unslothai/unsloth",
+      "owner": "unslothai",
+      "name": "unsloth",
+      "lang": "Python",
+      "new_stars": 336,
+      "total_stars": 86356,
+      "one_liner": "本地运行与训练大模型",
+      "display": "unsloth"
+    },
+    {
+      "rank": 10,
+      "repo": "hatchet-dev/hatchet",
+      "owner": "hatchet-dev",
+      "name": "hatchet",
+      "lang": "Go",
+      "new_stars": 313,
+      "total_stars": 8915,
+      "one_liner": "后台任务与持久工作流编排引擎",
+      "display": "hatchet"
+    }
+  ],
+  "note_title": "GitHub 飙升榜 1月1日｜榜首 +1568 星",
+  "hashtags": [
+    "#GitHub",
+    "#开源项目",
+    "#开发者",
+    "#AI",
+    "#开源工具",
+    "#程序员"
+  ],
+  "sources": [
+    "https://github.com/trending?since=daily",
+    "https://docs.github.com/rest/repos/repos"
+  ],
+  "disclaimer": "按 stars today 降序取前 10 条；页面返回 15 条；总 star 为 API 精确整数；六席连续、四席新进。"
+}
